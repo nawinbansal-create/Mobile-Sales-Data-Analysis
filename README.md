@@ -18,8 +18,6 @@ This project focuses on analyzing mobile sales data and building an interactive 
 - Mobile Model-wise Sales Analysis
 - Day-wise Sales Trends
 
-## Dashboard Preview
-Add your dashboard screenshot here.
 
 ## Key Business Objectives
 - Understand sales performance across different cities.
